@@ -789,5 +789,12 @@
     "posted_at": "2026-11-28T22:16:29.746946+00:00",
     "post_id": "18497976067104257",
     "matched_story": false
+  },
+  {
+    "id": "alfven_velocity",
+    "name": "Alfv\u00e9n Velocity",
+    "posted_at": "2026-11-29T22:19:11.239051+00:00",
+    "post_id": "18336464680262867",
+    "matched_story": true
   }
 ]
