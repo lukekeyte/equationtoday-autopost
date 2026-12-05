@@ -817,5 +817,12 @@
     "posted_at": "2026-12-04T22:50:26.972536+00:00",
     "post_id": "17998973096845424",
     "matched_story": false
+  },
+  {
+    "id": "prony_equation",
+    "name": "Prony Equation",
+    "posted_at": "2026-12-05T22:30:55.041436+00:00",
+    "post_id": "18505064356105861",
+    "matched_story": true
   }
 ]
