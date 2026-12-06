@@ -824,5 +824,12 @@
     "posted_at": "2026-12-05T22:30:55.041436+00:00",
     "post_id": "18505064356105861",
     "matched_story": true
+  },
+  {
+    "id": "laplace_equation_v1",
+    "name": "Laplace's Equation (Version 1)",
+    "posted_at": "2026-12-06T22:30:47.338900+00:00",
+    "post_id": "18139016149748083",
+    "matched_story": false
   }
 ]
