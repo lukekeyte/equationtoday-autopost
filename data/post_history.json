@@ -838,5 +838,12 @@
     "posted_at": "2026-12-08T04:41:57.532704+00:00",
     "post_id": "18100176332665848",
     "matched_story": false
+  },
+  {
+    "id": "helmholtz_free_energy_v1",
+    "name": "Helmholtz Free Energy (Version 1)",
+    "posted_at": "2026-12-09T01:30:17.940174+00:00",
+    "post_id": "18192666067414972",
+    "matched_story": false
   }
 ]
