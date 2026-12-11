@@ -852,5 +852,12 @@
     "posted_at": "2026-12-10T05:59:49.507870+00:00",
     "post_id": "18251909773315060",
     "matched_story": false
+  },
+  {
+    "id": "stefan_boltzmann_law",
+    "name": "Stefan-Boltzmann Law",
+    "posted_at": "2026-12-11T07:51:17.648332+00:00",
+    "post_id": "18173726197482721",
+    "matched_story": true
   }
 ]
