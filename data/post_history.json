@@ -880,5 +880,12 @@
     "posted_at": "2026-12-15T12:17:53.079741+00:00",
     "post_id": "18344680921272986",
     "matched_story": false
+  },
+  {
+    "id": "einstein_field_equations_no_lambda_v1",
+    "name": "Einstein Field Equations (No Lambda, Version 1)",
+    "posted_at": "2026-12-16T07:32:43.296943+00:00",
+    "post_id": "18132780481860833",
+    "matched_story": false
   }
 ]
