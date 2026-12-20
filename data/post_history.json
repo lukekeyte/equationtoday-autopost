@@ -915,5 +915,12 @@
     "posted_at": "2026-12-19T19:24:12.984252+00:00",
     "post_id": "17900073111653765",
     "matched_story": false
+  },
+  {
+    "id": "poisson_equation_v1",
+    "name": "Poisson's Equation (Version 1)",
+    "posted_at": "2026-12-20T19:40:51.926957+00:00",
+    "post_id": "18114603737617071",
+    "matched_story": true
   }
 ]
